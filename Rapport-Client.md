@@ -35,19 +35,19 @@ De plus, il nous est demandé de préparer au mieux, au niveau téléphonique, u
 Pour le service de containers, nous avons choisi Docker. Le service Web sera quant à lui desservi par Apache, et enfin, le service DNS fonctionnera via Bind9.
 
 ### Choix et justifications de la solution
-* Docker:
-Docker est tout simplement le meilleur dans le domaine, il n’a pas de concurrence directe.
-* Apache: 
-Apache est statique basé sur fichier
-Permet des configurations supplémentaires
-Possède des modules supplémentaires chargeables dynamiquement (simplement via un téléchargement de fichier).
-Apache a une excellente sécurité.
-* Bind9: 
-Bind9 est le seul dans le milieu, il n’a aucune concurrence.
+1. Docker:
+* Docker est tout simplement le meilleur dans le domaine, il n’a pas de concurrence directe.
+2. Apache: 
+* Apache est statique basé sur fichier
+* Permet des configurations supplémentaires
+* Possède des modules supplémentaires chargeables dynamiquement (simplement via un téléchargement de fichier).
+* Apache a une excellente sécurité.
+3. Bind9: 
+* Bind9 est le seul dans le milieu, il n’a aucune concurrence.
 
 
-Schéma Réseau WoodyToys
+### Schéma Réseau WoodyToys
 
 
-Schéma Prototype	
+### Schéma Prototype	
 	
