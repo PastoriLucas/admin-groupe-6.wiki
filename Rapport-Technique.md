@@ -6,7 +6,7 @@ Lors de cette première session l’objectif était d’installer un serveur web
 
 ## Etat actuel :
 
-### Serveur Web
+### Serveur Web :
 Notre serveur web tourne et est fonctionnel dans Ubuntu grâce au docker d’Apache.
 Le docker du serveur DNS quant à lui est installé mais ne fonctionne pas..
 
