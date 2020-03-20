@@ -1,4 +1,4 @@
-# Rapport Technique.
+# Rapport Technique
 
 ## Présentation du projet :
 
