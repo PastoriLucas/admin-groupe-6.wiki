@@ -1,16 +1,11 @@
-Debongnie Nathan									13/03/2020
-Luyckx Matthieu									Groupe 6
-Pastori Lucas
-
-Administration Systèmes et Réseaux :
-Rapport Client
+# Rapport Client
 
 
-Cahier des charges
+_**## Cahier des charges**_
 
 WoodyToys, une petite entreprise fabriquant des jouets en bois, désire renouveler ses serveurs qui se font vieux. Nous avons donc été appelé dans le but de concevoir le nouveau réseau de l’entreprise. Le but sera donc d’installer tous les systèmes adéquats pour permettre à cette entreprise d’avoir une installation réseau de meilleure qualité.
 
-Traduction des besoins en langage informatique
+## Traduction des besoins en langage informatique
 
 Plusieurs points clés assureront le bon suivi de la création et de la mise en place du nouveau réseau. Les voici détaillés dans un langage plus informatique 
 Le premier point clé de cette conception sera la mise en place de la résolution DNS. 
@@ -35,22 +30,20 @@ En plus de tout cela, tous les employés se doivent de posséder un boîte vocal
 
 De plus, il nous est demandé de préparer au mieux, au niveau téléphonique, une potentielle fusion découlant du rachat d’une entreprise concurrente par WoodyToys. Dès lors, il faudra fusionner les deux plans d’adressage, tout en effectuant un minimum de changements au plan initial de l’entreprise. Il faudra également penser que les deux serveurs téléphoniques devront se contacter mutuellement, au travers également d’un nouveau plan d’adressage.
 
-Propositions de solutions techniques
+## Propositions de solutions techniques
 
 Pour le service de containers, nous avons choisi Docker. Le service Web sera quant à lui desservi par Apache, et enfin, le service DNS fonctionnera via Bind9.
 
-Choix et justifications de la solution
-Docker:
+### Choix et justifications de la solution
+* Docker:
 Docker est tout simplement le meilleur dans le domaine, il n’a pas de concurrence directe.
-Apache: 
+* Apache: 
 Apache est statique basé sur fichier
 Permet des configurations supplémentaires
-	Possède des modules supplémentaires chargeables dynamiquement 
-(simplement via un téléchargement de fichier).
-	Apache a une excellente sécurité.
-
-	Bind9: 
-		Bind9 est le seul dans le milieu, il n’a aucune concurrence.
+Possède des modules supplémentaires chargeables dynamiquement (simplement via un téléchargement de fichier).
+Apache a une excellente sécurité.
+* Bind9: 
+Bind9 est le seul dans le milieu, il n’a aucune concurrence.
 
 
 Schéma Réseau WoodyToys
