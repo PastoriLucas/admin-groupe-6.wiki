@@ -8,7 +8,7 @@ Lors de cette première session l’objectif était d’installer un serveur web
 
 ### Serveur Web :
 Notre serveur web tourne et est fonctionnel dans Ubuntu grâce au docker d’Apache.
-Le docker du serveur DNS quant à lui est installé mais ne fonctionne pas..
+Le docker du serveur DNS quant à lui est installé mais ne fonctionne pas.. *Bien qu'ayant passé des heures à chercher ce qu'il n'allait pas, nous n'arrivons pas à cibler le problème concret qui nous fait face, et n'arrivons donc toujours pas à faire marcher le DNS.*
 
 ### Schéma Réseaux Woodytoys :
 Au niveau de notre Schéma réseaux, nous possédons une première zone qui est notre DMZ contenant tout les services répondant à des requêtes venant de l'extérieur(DNS, Mail, VOIP,etc…). Nous avons ensuite le réseau local qui lui contient les serveurs ne recevant pas de requêtes de l'extérieur. Et un dernier réseau comprenant les Vlans ainsi que les machines appartenant à l’entreprise.
