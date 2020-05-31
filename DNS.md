@@ -1,11 +1,11 @@
 ## Installation :
 Il faut d'abord télécharger notre image docker  : 
 
-"docker pull inkmonster/admin:resolv"
+"docker pull inkmonster/admin:extsoa"
 
 Ensuite : 
 
-"docker run -dit -p 5060:5060 --name resolv inkmonster/admin:resolv
+"docker run -dit -p 5060:5060 --name resolv inkmonster/admin:extsoa
 
 
 "docker pull inkmonster/admin:
