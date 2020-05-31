@@ -1,12 +1,13 @@
 # Rapport Technique
 
-## 1) Introduction
+## Introduction
 
 Ci-dessous sont répertoriées l'état d'avancement des différents service que nous avons instaurés dans le cadre de ce projet.
 
-## 2) Serveur Web :
-Notre serveur web tourne et est fonctionnel dans Ubuntu grâce au docker d’Apache.
-Le docker du serveur DNS quant à lui est également fonctionnel, nous avons enfin réussi à régler le soucis après plusieurs heures de recherche. Il aura fallu recommencer le docker depuis le début pour avoir enfin un résultat fonctionnel. Tout cela est dû au port 53 qui n'était pas ouvert pour UDP.
+### 1) DNS :
+Notre DNS fonctionne grâce à un container Docker contenant le service Bind9. Nous avons choisi Bind9 tout simplement parce que c'est le plus courant pour configurer un DNS, et on peut même dire que c'est le seul dans le milieu.
+Notre serveur web tourne et est fonctionnel dans Ubuntu grâce au docker d’Apache. Le docker du serveur DNS est également fonctionnel. Il aura fallu recommencer le docker depuis le début pour avoir enfin un résultat fonctionnel.
+Nous avons donc créé deux Dockers différents pour séparer le SOA externe du SOA interne. Le premier, l'externe, sert à convertir les différents nom de domaines venant de l'extérieur vers des adresses IP propres à Woodytoys. Quant au SOA interne, lui, sert en tant que résolveur pour les différents accès internes à l'entreprise.
 
 ### Schéma Réseaux Woodytoys :
 Au niveau de notre Schéma réseaux, nous possédons une première zone qui est notre DMZ contenant tout les services répondant à des requêtes venant de l'extérieur(DNS, Mail, VOIP,etc…). Nous avons ensuite le réseau local qui lui contient les serveurs ne recevant pas de requêtes de l'extérieur. Et un dernier réseau comprenant les Vlans ainsi que les machines appartenant à l’entreprise.
