@@ -1,14 +1,12 @@
 ## Installation :
-Il faut d'abord télécharger notre image docker  : 
+Récupérer l'image 
 
-"docker pull inkmonster/admin:extsoa"
+* "docker pull inkmonster/admin:extsoa"
 
-Ensuite : 
+Démarrer l'image
 
-"docker run -dit -p 5060:5060 --name resolv inkmonster/admin:extsoa
+* "docker run -dit -p 5060:5060 --name resolv inkmonster/admin:extsoa"
 
-
-"docker pull inkmonster/admin:
 ## Configuration : 
 ### Résolveur
 pour configurer le résolveur, il suffit de remplacer les fichiers se trouvant dans /etc ou /etc/bind9 ayant le même nom par ceux se trouvant [ici](https://github.com/PastoriLucas/admin-groupe-6/tree/master/resolveur) sans considérer les fichiers dockerfile et dockerfile.save
