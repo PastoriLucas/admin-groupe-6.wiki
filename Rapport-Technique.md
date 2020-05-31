@@ -1,14 +1,12 @@
 # Rapport Technique
 
-## Présentation du projet :
+## 1) Introduction
 
-Lors de cette première session l’objectif était d’installer un serveur web ainsi qu’un serveur DNS. La majorité de la mission a été de bien comprendre ce qui était demandé et la réflexion autour de tout cela. Comme première étape, nous avons dû installer une machine virtuelle pour simuler Ubuntu et faire nos premiers tests. Par après il nous a fallu installer docker dans notre Ubuntu afin de pouvoir utiliser les Dockerfiles nous permettant de faire tourner nos serveurs.
+Ci-dessous sont répertoriées l'état d'avancement des différents service que nous avons instaurés dans le cadre de ce projet.
 
-## Etat actuel :
-
-### Serveur Web :
+## 2) Serveur Web :
 Notre serveur web tourne et est fonctionnel dans Ubuntu grâce au docker d’Apache.
-Le docker du serveur DNS quant à lui est installé mais ne fonctionne pas.. *Bien qu'ayant passé des heures à chercher ce qu'il n'allait pas, nous n'arrivons pas à cibler le problème concret qui nous fait face, et n'arrivons donc toujours pas à faire marcher le DNS.*
+Le docker du serveur DNS quant à lui est également fonctionnel, nous avons enfin réussi à régler le soucis après plusieurs heures de recherche. Il aura fallu recommencer le docker depuis le début pour avoir enfin un résultat fonctionnel. Tout cela est dû au port 53 qui n'était pas ouvert pour UDP.
 
 ### Schéma Réseaux Woodytoys :
 Au niveau de notre Schéma réseaux, nous possédons une première zone qui est notre DMZ contenant tout les services répondant à des requêtes venant de l'extérieur(DNS, Mail, VOIP,etc…). Nous avons ensuite le réseau local qui lui contient les serveurs ne recevant pas de requêtes de l'extérieur. Et un dernier réseau comprenant les Vlans ainsi que les machines appartenant à l’entreprise.
