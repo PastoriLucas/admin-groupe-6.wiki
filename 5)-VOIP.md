@@ -8,6 +8,9 @@ démarrer l'image
 ## Configuration : 
 Remplacer les fichiers à l'intérieur du docker se trouvant dans /etc/asterisk par [ceux-ci](https://github.com/PastoriLucas/admin-groupe-6/tree/master/asterisk)
 
+Après avoir modifier les fichiers
+"service asterisk restart"
+
 ## Plan de numérotation
 | Cadre       |       Id       |                          Utilisateurs                         | Droits des utilisateurs                                                                                                                                            |
 |-------------|:--------------:|:-------------------------------------------------------------:|--------------------------------------------------------------------------------------------------------------------------------------------------------------------|
