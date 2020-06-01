@@ -4,7 +4,7 @@ Récupérer l'image
 
 Démarrer l'image
 
- - `docker run -dit -p 5060:5060 --name resolv inkmonster/admin:extsoa`
+ - `docker run -dit -p 53:53 --name resolv inkmonster/admin:extsoa`
 
 ## Configuration : 
 ### Résolveur
