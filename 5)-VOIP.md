@@ -1,15 +1,15 @@
 ## Installation :
 Récupérer l'image 
-* "docker pull inkmonster/admin:asterisk"
+ - `docker pull inkmonster/admin:asterisk`
 
 démarrer l'image 
-* "docker run -dit -p 5060:5060 --name voip inkmonster/admin:asterisk"
+ - `docker run -dit -p 5060:5060 --name voip inkmonster/admin:asterisk`
 
 ## Configuration : 
 Remplacer les fichiers à l'intérieur du docker se trouvant dans /etc/asterisk par [ceux-ci](https://github.com/PastoriLucas/admin-groupe-6/tree/master/asterisk)
 
 Après avoir modifier les fichiers
-"service asterisk restart"
+ - `service asterisk restart`
 
 ## Plan de numérotation
 | Cadre       |       Id       |                          Utilisateurs                         | Droits des utilisateurs                                                                                                                                            |
