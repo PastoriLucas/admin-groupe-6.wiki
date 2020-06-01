@@ -5,6 +5,10 @@
 * Étoffement des justifications concernant les choix. 
 * Ajout de la méthodologie suivie.
 
+### Rapport client
+* Développement du cahier des charges
+* Choix et justifications des solutions techniques réécrites avec plus de détails
+
 Pour la version finale des rapports nous avons par contre retiré les textes en italique de telle manière à ce que ce soit plus propre.
 
 ### Github
