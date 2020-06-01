@@ -1,6 +1,8 @@
 # Nathan Debongnie
 ## Contribution au projet
+A cause de problèmes avec ma machine virtuelle Ubuntu installée sur VM-Ware, j'ai eu beaucoup de mal à configurer SSH sur mon VPS. La disparition répétitive de ma clé SSH m'a fait perdre du temps mais aussi beaucoup de patience. Je n'ai jamais vraiment pu me plonger longtemps dans celui-ci. Ensuite, j'ai essayé de travailler sur VOIP. Ma VM m'a à nouveau fait des misères, et un simple "docker build" était impossible. Je suis malgré tout resté présent avec les autres membres du groupe, même si ma contribution était assez limitée. 
 ## Retour personnel
+Ce projet est clairement le projet qui m'a le moins attiré cette année. Je ne voyais pas comment m'y lancer et vers ou il nous mènerait. Les problèmes que j'ai eu ont également eu un grand impact sur mon implication dans ce projet. Si même les simples commandes de configuration de base (SSH, création d'un docker, ...) ne fonctionnent pas, je n’espérait même pas parvenir a faire avancé d'autres choses plus complexes. 
 
 # Matthieu Luyckx
 ## Contribution au projet
