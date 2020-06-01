@@ -20,3 +20,8 @@ Après avoir modifier les fichiers
 | Direction   |      4001      |                     Directeur et Voicemail                    | Les appels entrant pour le directeur doivent être redirigé vers la secrétaire. Il peut joindre en interne et en externe. Il peut appeler tout le monde en interne. |
 | Secrétaire  |      5001      |                    Secrétaire et Voicemail                    | Il peut contacter n'importe qui et les appels de l'extérieur lui parviennent aussi                                                                                 |
 
+## TroubleShooting
+Certaines commande peuvent être utile pour troubleshooter asterisk une fois dans le CLI (commande : "asterisk -rvvv") de celui-ci
+
+* sip show peers
+* sip set debug on
